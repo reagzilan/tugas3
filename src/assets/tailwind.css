@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark Theme Base Styles */
+@layer base {
+  body {
+    @apply bg-dark text-gray-100;
+  }
+}
+
+/* Custom Glassmorphism Utilities */
+@layer utilities {
+  .glass-card {
+    @apply bg-dark-card/50 backdrop-blur-xl border border-dark rounded-xl;
+  }
+  
+  .glass-hover {
+    @apply hover:bg-dark-card/70 transition-all duration-200;
+  }
+}
